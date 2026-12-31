@@ -6,7 +6,7 @@
 2. Data validation
 3. Data transformation -- Feature Engineering, Data preprocessing
 4. Model Trainer
-5. Model evaluation
+5. Model evaluation -- MLFlow
 
 ## Workflows
 
